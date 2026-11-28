@@ -5,7 +5,6 @@ import { useAuth } from '@/context/AuthContext';
 import { useSignOut } from '@/hooks/useSignOut';
 import Avatar from '@/components/ui/Avatar';
 import BrandLogo from '@/components/BrandLogo';
-import Badge from '@/components/ui/Badge';
 import { cn } from '@/lib/cn';
 import { paths } from '@/routes/paths';
 import { isPathActive, navigationGroups } from './navItems';
