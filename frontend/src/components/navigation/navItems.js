@@ -32,7 +32,6 @@ export const navigationGroups = [
       { to: paths.hackathons, label: 'Hackathons', icon: CalendarDays },
       { to: paths.resources, label: 'Resources', icon: FolderOpen },
       { to: paths.search, label: 'Search', icon: Search },
-      { to: paths.designSystem, label: 'Design system', icon: Palette },
     ],
   },
   {
