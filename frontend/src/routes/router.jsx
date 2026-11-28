@@ -11,7 +11,6 @@ import ProtectedRoute from '@/routes/ProtectedRoute';
 /** Public pages from Phase 4 — route-split so the landing page stays small. */
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const AppLayout = lazy(() => import('@/layouts/AppLayout'));
-const DesignSystemPage = lazy(() => import('@/pages/DesignSystemPage'));
 const HackathonExplorerPage = lazy(() => import('@/pages/Hackathons/HackathonExplorerPage'));
 const HackathonDetailPage = lazy(() => import('@/pages/Hackathons/HackathonDetailPage'));
 const ResourcesPage = lazy(() => import('@/pages/Resources/ResourcesPage'));
@@ -48,10 +47,6 @@ export const router = createBrowserRouter([
     element: <PublicLayout />,
     children: [
       { index: true, element: lazyPage(<HomePage />, 'Loading FusionV…') },
-      {
-        path: 'design-system',
-        element: lazyPage(<DesignSystemPage />, 'Loading the design system…'),
-      },
       {
         path: 'hackathons',
         element: lazyPage(<HackathonExplorerPage />, 'Loading hackathons…'),
