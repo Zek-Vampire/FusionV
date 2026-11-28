@@ -132,9 +132,6 @@ export default function PublicLayout() {
             <Link to={paths.search} className="transition-colors hover:text-lime">
               Search
             </Link>
-            <Link to={paths.designSystem} className="transition-colors hover:text-lime">
-              Design system
-            </Link>
           </div>
         </div>
       </footer>
