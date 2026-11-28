@@ -22,11 +22,6 @@ export default function Sidebar() {
         <Link to={paths.home} aria-label="FusionV home" className="inline-flex rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime">
           <BrandLogo imageClassName="h-10 w-10" textClassName="text-xl" />
         </Link>
-        <div className="mt-3">
-          <Badge variant="lime" dot>
-            Design system · Phase 3
-          </Badge>
-        </div>
       </div>
 
       <nav aria-label="Primary" className="scrollbar-thin flex-1 overflow-y-auto px-3 py-4">
