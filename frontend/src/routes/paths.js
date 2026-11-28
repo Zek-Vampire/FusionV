@@ -3,7 +3,6 @@ export const paths = {
   home: '/',
   login: '/login',
   signup: '/signup',
-  designSystem: '/design-system',
 
   hackathons: '/hackathons',
   hackathon: (id) => `/hackathons/${id}`,
